@@ -1,35 +1,42 @@
 DEBUG urllib3.util.retry: Converted retries value: 2 -> Retry(total=2, connect=None, read=None, redirect=None, status=None)
 DEBUG urllib3.connectionpool: Starting new HTTPS connection (1): www.mof.gov.cy:443
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16 HTTP/1.1" 200 4952
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/4EB7C8DDB9ADE580C2258EAE002401B9?OpenDocument HTTP/1.1" 200 4256
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/4EB7C8DDB9ADE580C2258EAE002401B9/$file/5102%2013%2011%202026%20PARARTIMA%201o%20MEROS%20I.pdf HTTP/1.1" 200 2291440
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=2 HTTP/1.1" 200 4685
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=3 HTTP/1.1" 200 4595
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/4275948E9CD48DB8C2258EAE0023E3CF?OpenDocument HTTP/1.1" 200 4285
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/4275948E9CD48DB8C2258EAE0023E3CF/$file/4320%2013%2011%202026%20PARARTIMA%201o%20MEROS%20III.pdf HTTP/1.1" 200 7629999
+DEBUG urllib3.util.retry: Incremented Retry for (url='/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16'): Retry(total=1, connect=None, read=None, redirect=None, status=None)
+WARNING urllib3.connectionpool: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'BrokenPipeError(32, 'Broken pipe')': /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16
+DEBUG urllib3.connectionpool: Starting new HTTPS connection (2): www.mof.gov.cy:443
+DEBUG urllib3.util.retry: Incremented Retry for (url='/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16'): Retry(total=0, connect=None, read=None, redirect=None, status=None)
+WARNING urllib3.connectionpool: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'BrokenPipeError(32, 'Broken pipe')': /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16
+DEBUG urllib3.connectionpool: Starting new HTTPS connection (3): www.mof.gov.cy:443
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16 HTTP/1.1" 200 4949
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/119A60DBC7755C09C2258EB50022B258?OpenDocument HTTP/1.1" 200 4249
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/119A60DBC7755C09C2258EB50022B258/$file/5103%2020%2011%202026%20PARARTIMA%201o%20MEROS%20I.pdf HTTP/1.1" 200 325343
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=2 HTTP/1.1" 200 4741
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/AEA0C90259894D62C2258EB50032D55E?OpenDocument HTTP/1.1" 200 4307
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/AEA0C90259894D62C2258EB50032D55E/$file/4558%2020%2011%202026%20PARART%CE%99MA%201o%20MEROS%20II.pdf HTTP/1.1" 200 1270988
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=3 HTTP/1.1" 200 4656
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/DD775320E452D343C2258EB500330593?OpenDocument HTTP/1.1" 200 4280
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/DD775320E452D343C2258EB500330593/$file/4321%2020%2011%202026%20PARARTIMA%201o%20MEROS%20III.pdf HTTP/1.1" 200 2935538
 DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=6 HTTP/1.1" 200 5506
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/1AC422B756E49F0BC2258EAE003F6595?OpenDocument HTTP/1.1" 200 4260
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/1AC422B756E49F0BC2258EAE003F6595/$file/6060%2013%2011%202026%20PARARTIMA%203o%20MEROS%20I.pdf HTTP/1.1" 200 176794
 DEBUG urllib3.connectionpool: Resetting dropped connection: www.mof.gov.cy
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/CA1A3D136AA3B792C2258EAE00376785?OpenDocument HTTP/1.1" 200 4264
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/CA1A3D136AA3B792C2258EAE00376785/$file/6059%2013%2011%202026%20PARARTIMA%203o%20MEROS%20I.pdf HTTP/1.1" 200 297415
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/3CE076F82F729B47C2258EAE00243060?OpenDocument HTTP/1.1" 200 4265
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/3CE076F82F729B47C2258EAE00243060/$file/6058%2013%2011%202026%20PARARTIMA%203o%20MEROS%20I.pdf HTTP/1.1" 200 2087913
-INFO root: gazette: 25 items
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/C1E2A9F9D829C776C2258EB50022EC97?OpenDocument HTTP/1.1" 200 4266
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/C1E2A9F9D829C776C2258EB50022EC97/$file/6061%2020%2011%202026%20PARARTIMA%203o%20MEROS%20I.pdf HTTP/1.1" 200 568935
+INFO root: gazette: 15 items
 DEBUG urllib3.connectionpool: Starting new HTTPS connection (1): www.cylaw.org:443
-DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /nomoi/2026_arith_index.html HTTP/1.1" 200 None
-DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /nomoi/arith/2026_1_144.pdf HTTP/1.1" 200 209016
-DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /nomoi/arith/2026_1_143.pdf HTTP/1.1" 200 131798
-DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /nomoi/arith/2026_1_142.pdf HTTP/1.1" 200 201536
-DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /nomoi/arith/2026_2_044.pdf HTTP/1.1" 200 776871
-DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /nomoi/arith/2026_2_043.pdf HTTP/1.1" 200 793049
-DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /nomoi/arith/2026_2_042.pdf HTTP/1.1" 200 1086231
-DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /nomoi/arith/2026_3_006.pdf HTTP/1.1" 200 5412238
-DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /nomoi/arith/2026_3_005.pdf HTTP/1.1" 200 5397237
-DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /nomoi/arith/2026_3_004.pdf HTTP/1.1" 200 4190560
-INFO root: cylaw: 0 items
+DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /nomoi/2026_arith_index.html HTTP/1.1" 403 None
+WARNING cylaw_digest.http: fetch failed https://www.cylaw.org/nomoi/2026_arith_index.html -> 403 cloudflare
+INFO root: cylaw: 0 items (BLOCKED: cloudflare)
+DEBUG urllib3.connectionpool: Resetting dropped connection: www.cylaw.org
 DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /KDP/2026.html HTTP/1.1" 200 None
-INFO root: cylawkdp: 0 items
+DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /KDP/data/2026_1_400.pdf HTTP/1.1" 200 241690
+DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /KDP/data/2026_1_401.pdf HTTP/1.1" 200 239523
+DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /KDP/data/2026_1_402.pdf HTTP/1.1" 200 278291
+DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /KDP/data/2026_1_403.pdf HTTP/1.1" 200 110458
+DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /KDP/data/2026_1_404.pdf HTTP/1.1" 200 135589
+DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /KDP/data/2026_1_405.pdf HTTP/1.1" 200 183526
+DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /KDP/data/2026_1_406.pdf HTTP/1.1" 200 184392
+DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /KDP/data/2026_1_407.pdf HTTP/1.1" 200 112128
+DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /KDP/data/2026_1_408.pdf HTTP/1.1" 200 143576
+DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /KDP/data/2026_1_409.pdf HTTP/1.1" 200 197442
+INFO root: cylawkdp: 10 items
 DEBUG urllib3.connectionpool: Starting new HTTPS connection (1): www.nomoplatform.cy:443
 DEBUG urllib3.connectionpool: https://www.nomoplatform.cy:443 "GET /wp-json/wp/v2/bill-status?_fields=id%2Cname%2Cslug&per_page=100&page=1 HTTP/1.1" 403 None
 WARNING cylaw_digest.http: fetch failed https://www.nomoplatform.cy/wp-json/wp/v2/bill-status?_fields=id%2Cname%2Cslug&per_page=100&page=1 -> 403 cloudflare
@@ -44,26 +51,23 @@ DEBUG urllib3.connectionpool: https://www.nomoplatform.cy:443 "GET /wp-json/wp/v
 WARNING cylaw_digest.http: fetch failed https://www.nomoplatform.cy/wp-json/wp/v2/competent-ministry?_fields=id%2Cname%2Cslug&per_page=100&page=1 -> 403 cloudflare
 INFO root: nomoplatform: 0 items (BLOCKED: cloudflare)
 DEBUG urllib3.connectionpool: Starting new HTTPS connection (1): www.gov.cy:443
-DEBUG urllib3.connectionpool: https://www.gov.cy:443 "GET /wp-json/wp/v2/posts?after=2026-11-09T00%3A00%3A00&before=2026-11-15T23%3A59%3A59&categories=182%2C183%2C254%2C218%2C188%2C217&per_page=100&page=1&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Clink%2Ctitle%2Cexcerpt%2Ccontent%2Ccategories HTTP/1.1" 200 None
-INFO root: govcy: 41 items
+DEBUG urllib3.connectionpool: https://www.gov.cy:443 "GET /wp-json/wp/v2/posts?after=2026-11-16T00%3A00%3A00&before=2026-11-22T23%3A59%3A59&categories=182%2C183%2C254%2C218%2C188%2C217&per_page=100&page=1&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Clink%2Ctitle%2Cexcerpt%2Ccontent%2Ccategories HTTP/1.1" 200 None
+INFO root: govcy: 42 items
 DEBUG urllib3.connectionpool: Starting new HTTPS connection (1): www.companies.gov.cy:443
 DEBUG urllib3.connectionpool: https://www.companies.gov.cy:443 "GET /gr/%CE%B2%CE%AC%CF%83%CE%B7-%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CF%8E%CE%BD/%CE%BD%CE%AD%CE%B1 HTTP/1.1" 200 None
 INFO root: registrar: 0 items
 DEBUG urllib3.connectionpool: Starting new HTTPS connection (1): www.centralbank.cy:443
 DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements HTTP/1.1" 200 None
-DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements/gov-mni-11-11-26 HTTP/1.1" 200 None
-DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements/imir-sept-2026-11-11-2026 HTTP/1.1" 200 None
-DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements/cir-statistics-october-2026-11-11-2026 HTTP/1.1" 200 None
-DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements/financial-literacy-10-11-2026 HTTP/1.1" 200 None
-DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements/gov-speech-10-11-2026 HTTP/1.1" 200 None
-DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements/10-11-26 HTTP/1.1" 200 None
-INFO root: cbc: 6 items
-window 2026-11-09..2026-11-15: collected 72, kept 22, other laws 7, dropped 50
-  gazette       ok                                       items=25
-  cylaw         ok                                       items=0
-  cylawkdp      ok                                       items=0
+DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements/foreign-direct-investment-2025-20-11-2026 HTTP/1.1" 200 None
+DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements/central-bank-of-cyprus-balance-sheet-as-at-the-end-of-october-2026-18-11-2026 HTTP/1.1" 200 None
+DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements/investment-funds-statistics-16-11-2026 HTTP/1.1" 200 None
+INFO root: cbc: 3 items
+window 2026-11-16..2026-11-22: collected 60, kept 19, other laws 0, dropped 41
+  gazette       ok                                       items=15
+  cylaw         BLOCKED cloudflare                       items=0
+  cylawkdp      ok                                       items=10
   nomoplatform  BLOCKED cloudflare                       items=0
-  govcy         ok                                       items=41
+  govcy         ok                                       items=42
   registrar     ok                                       items=0
-  cbc           ok                                       items=6
-→ runs/2026-11-09_2026-11-15/skeleton.md
+  cbc           ok                                       items=3
+→ runs/2026-11-16_2026-11-22/skeleton.md

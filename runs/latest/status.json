@@ -1,13 +1,13 @@
 {
   "window": {
-    "start": "2026-11-09",
-    "end": "2026-11-15"
+    "start": "2026-11-16",
+    "end": "2026-11-22"
   },
-  "generated": "2026-11-16T11:52:53",
-  "host": "runnervmccnms",
+  "generated": "2026-11-23T13:26:51",
+  "host": "runnervm0hi8g",
   "sources": {
     "gazette": {
-      "items": 25,
+      "items": 15,
       "gazette_app16": {
         "ok": true,
         "listed": 8,
@@ -17,99 +17,99 @@
         "label": "Παρ. Ι(Ι)",
         "issues": [
           {
-            "number": "5102",
-            "date": "2026-11-13"
+            "number": "5103",
+            "date": "2026-11-20"
           }
         ],
-        "latest_listed": "2026-11-13"
+        "latest_listed": "2026-11-20"
       },
       "gazette_app2": {
         "ok": true,
-        "listed": 2,
-        "in_window": 0,
+        "listed": 3,
+        "in_window": 1,
         "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=2",
         "warning": null,
         "label": "Παρ. Ι(ΙΙ)",
-        "issues": [],
-        "latest_listed": "2026-11-06"
+        "issues": [
+          {
+            "number": "4558",
+            "date": "2026-11-20"
+          }
+        ],
+        "latest_listed": "2026-11-20"
       },
       "gazette_app3": {
         "ok": true,
-        "listed": 1,
+        "listed": 2,
         "in_window": 1,
         "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=3",
-        "warning": "live view starts at 2026-11-13, window starts 2026-11-09 – older issues are only in the yearly archive",
+        "warning": null,
         "label": "Παρ. Ι(ΙΙΙ)",
         "issues": [
           {
-            "number": "4320",
-            "date": "2026-11-13"
+            "number": "4321",
+            "date": "2026-11-20"
           }
         ],
-        "latest_listed": "2026-11-13"
+        "latest_listed": "2026-11-20"
       },
       "gazette_app6": {
         "ok": true,
         "listed": 20,
-        "in_window": 3,
+        "in_window": 1,
         "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=6",
         "warning": null,
         "label": "Παρ. ΙΙΙ(Ι)",
         "issues": [
           {
-            "number": "6060",
-            "date": "2026-11-13"
-          },
-          {
-            "number": "6059",
-            "date": "2026-11-13"
-          },
-          {
-            "number": "6058",
-            "date": "2026-11-13"
+            "number": "6061",
+            "date": "2026-11-20"
           }
         ],
-        "latest_listed": "2026-11-13"
+        "latest_listed": "2026-11-20"
       }
     },
     "cylaw": {
       "items": 0,
       "cylaw_index_2026": {
-        "ok": true,
-        "entries": 194,
+        "ok": false,
+        "reason": "cloudflare",
         "url": "https://www.cylaw.org/nomoi/2026_arith_index.html"
       },
       "cylaw_walk_2026_I": {
-        "fetched": 3,
-        "listed": 144,
-        "highest": "144(I)/2026",
-        "checked_down_to": "142(I)/2026"
+        "fetched": 0,
+        "listed": 0,
+        "highest": null,
+        "checked_down_to": null
       },
       "cylaw_walk_2026_II": {
-        "fetched": 3,
-        "listed": 44,
-        "highest": "44(II)/2026",
-        "checked_down_to": "42(II)/2026"
+        "fetched": 0,
+        "listed": 0,
+        "highest": null,
+        "checked_down_to": null
       },
       "cylaw_walk_2026_III": {
-        "fetched": 3,
-        "listed": 6,
-        "highest": "6(III)/2026",
-        "checked_down_to": "4(III)/2026"
-      }
+        "fetched": 0,
+        "listed": 0,
+        "highest": null,
+        "checked_down_to": null
+      },
+      "reason": "cloudflare"
     },
     "cylawkdp": {
-      "items": 0,
+      "items": 10,
       "kdp_index_2026": {
         "ok": true,
-        "entries": 390,
-        "in_window": 0,
+        "entries": 408,
+        "in_window": 10,
         "url": "https://www.cylaw.org/KDP/2026.html",
-        "latest": "391/2026",
-        "issues": []
+        "latest": "409/2026",
+        "issues": [
+          "6061"
+        ]
       },
       "kdp_pdfs_2026": {
-        "fetched": 0
+        "fetched": 10
       }
     },
     "nomoplatform": {
@@ -146,9 +146,9 @@
       "reason": "cloudflare"
     },
     "govcy": {
-      "items": 41,
+      "items": 42,
       "ok": true,
-      "posts": 41
+      "posts": 42
     },
     "registrar": {
       "items": 0,
@@ -156,20 +156,20 @@
       "listed": 9
     },
     "cbc": {
-      "items": 6,
+      "items": 3,
       "ok": true,
-      "listed": 790
+      "listed": 793
     }
   },
   "http": {
-    "requests": 38,
+    "requests": 34,
     "cached": 0,
-    "failed": 4
+    "failed": 5
   },
   "counts": {
-    "collected": 72,
-    "kept": 22,
-    "dropped": 50,
-    "other_laws": 7
+    "collected": 60,
+    "kept": 19,
+    "dropped": 41,
+    "other_laws": 0
   }
 }

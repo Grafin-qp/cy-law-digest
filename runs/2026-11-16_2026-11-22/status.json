@@ -1,0 +1,175 @@
+{
+  "window": {
+    "start": "2026-11-16",
+    "end": "2026-11-22"
+  },
+  "generated": "2026-11-23T13:26:51",
+  "host": "runnervm0hi8g",
+  "sources": {
+    "gazette": {
+      "items": 15,
+      "gazette_app16": {
+        "ok": true,
+        "listed": 8,
+        "in_window": 1,
+        "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16",
+        "warning": null,
+        "label": "Παρ. Ι(Ι)",
+        "issues": [
+          {
+            "number": "5103",
+            "date": "2026-11-20"
+          }
+        ],
+        "latest_listed": "2026-11-20"
+      },
+      "gazette_app2": {
+        "ok": true,
+        "listed": 3,
+        "in_window": 1,
+        "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=2",
+        "warning": null,
+        "label": "Παρ. Ι(ΙΙ)",
+        "issues": [
+          {
+            "number": "4558",
+            "date": "2026-11-20"
+          }
+        ],
+        "latest_listed": "2026-11-20"
+      },
+      "gazette_app3": {
+        "ok": true,
+        "listed": 2,
+        "in_window": 1,
+        "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=3",
+        "warning": null,
+        "label": "Παρ. Ι(ΙΙΙ)",
+        "issues": [
+          {
+            "number": "4321",
+            "date": "2026-11-20"
+          }
+        ],
+        "latest_listed": "2026-11-20"
+      },
+      "gazette_app6": {
+        "ok": true,
+        "listed": 20,
+        "in_window": 1,
+        "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=6",
+        "warning": null,
+        "label": "Παρ. ΙΙΙ(Ι)",
+        "issues": [
+          {
+            "number": "6061",
+            "date": "2026-11-20"
+          }
+        ],
+        "latest_listed": "2026-11-20"
+      }
+    },
+    "cylaw": {
+      "items": 0,
+      "cylaw_index_2026": {
+        "ok": false,
+        "reason": "cloudflare",
+        "url": "https://www.cylaw.org/nomoi/2026_arith_index.html"
+      },
+      "cylaw_walk_2026_I": {
+        "fetched": 0,
+        "listed": 0,
+        "highest": null,
+        "checked_down_to": null
+      },
+      "cylaw_walk_2026_II": {
+        "fetched": 0,
+        "listed": 0,
+        "highest": null,
+        "checked_down_to": null
+      },
+      "cylaw_walk_2026_III": {
+        "fetched": 0,
+        "listed": 0,
+        "highest": null,
+        "checked_down_to": null
+      },
+      "reason": "cloudflare"
+    },
+    "cylawkdp": {
+      "items": 10,
+      "kdp_index_2026": {
+        "ok": true,
+        "entries": 408,
+        "in_window": 10,
+        "url": "https://www.cylaw.org/KDP/2026.html",
+        "latest": "409/2026",
+        "issues": [
+          "6061"
+        ]
+      },
+      "kdp_pdfs_2026": {
+        "fetched": 10
+      }
+    },
+    "nomoplatform": {
+      "items": 0,
+      "api_failures": [
+        {
+          "url": "https://www.nomoplatform.cy/wp-json/wp/v2/bill-status?_fields=id%2Cname%2Cslug&per_page=100&page=1",
+          "reason": "cloudflare",
+          "status": 403
+        },
+        {
+          "url": "https://www.nomoplatform.cy/wp-json/wp/v2/thematic-unit?_fields=id%2Cname%2Cslug&per_page=100&page=1",
+          "reason": "cloudflare",
+          "status": 403
+        },
+        {
+          "url": "https://www.nomoplatform.cy/wp-json/wp/v2/type-of-legislation?_fields=id%2Cname%2Cslug&per_page=100&page=1",
+          "reason": "cloudflare",
+          "status": 403
+        },
+        {
+          "url": "https://www.nomoplatform.cy/wp-json/wp/v2/competent-ministry?_fields=id%2Cname%2Cslug&per_page=100&page=1",
+          "reason": "cloudflare",
+          "status": 403
+        }
+      ],
+      "terms": {
+        "bill-status": 0,
+        "thematic-unit": 0,
+        "type-of-legislation": 0,
+        "competent-ministry": 0
+      },
+      "blocked": true,
+      "reason": "cloudflare"
+    },
+    "govcy": {
+      "items": 42,
+      "ok": true,
+      "posts": 42
+    },
+    "registrar": {
+      "items": 0,
+      "ok": true,
+      "listed": 9
+    },
+    "cbc": {
+      "items": 3,
+      "ok": true,
+      "listed": 793
+    }
+  },
+  "http": {
+    "requests": 34,
+    "cached": 0,
+    "failed": 5
+  },
+  "counts": {
+    "collected": 60,
+    "kept": 19,
+    "dropped": 41,
+    "other_laws": 0
+  }
+}
