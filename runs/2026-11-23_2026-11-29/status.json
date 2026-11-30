@@ -1,0 +1,187 @@
+{
+  "window": {
+    "start": "2026-11-23",
+    "end": "2026-11-29"
+  },
+  "generated": "2026-11-30T14:11:00",
+  "host": "runnervm3lb7s",
+  "sources": {
+    "gazette": {
+      "items": 0,
+      "gazette_app16": {
+        "ok": true,
+        "listed": 9,
+        "in_window": 1,
+        "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16",
+        "warning": null,
+        "label": "Παρ. Ι(Ι)",
+        "issues": [
+          {
+            "number": "5104",
+            "date": "2026-11-25"
+          }
+        ],
+        "latest_listed": "2026-11-25"
+      },
+      "gazette_pdf_failures": [
+        {
+          "issue": "5104",
+          "reason": "connection"
+        },
+        {
+          "issue": "4559",
+          "reason": "connection"
+        },
+        {
+          "issue": "4322",
+          "reason": "connection"
+        },
+        {
+          "issue": "6062",
+          "reason": "connection"
+        }
+      ],
+      "gazette_app2": {
+        "ok": true,
+        "listed": 4,
+        "in_window": 1,
+        "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=2",
+        "warning": null,
+        "label": "Παρ. Ι(ΙΙ)",
+        "issues": [
+          {
+            "number": "4559",
+            "date": "2026-11-25"
+          }
+        ],
+        "latest_listed": "2026-11-25"
+      },
+      "gazette_app3": {
+        "ok": true,
+        "listed": 3,
+        "in_window": 1,
+        "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=3",
+        "warning": null,
+        "label": "Παρ. Ι(ΙΙΙ)",
+        "issues": [
+          {
+            "number": "4322",
+            "date": "2026-11-25"
+          }
+        ],
+        "latest_listed": "2026-11-25"
+      },
+      "gazette_app6": {
+        "ok": true,
+        "listed": 20,
+        "in_window": 1,
+        "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=6",
+        "warning": null,
+        "label": "Παρ. ΙΙΙ(Ι)",
+        "issues": [
+          {
+            "number": "6062",
+            "date": "2026-11-27"
+          }
+        ],
+        "latest_listed": "2026-11-27"
+      },
+      "reason": "connection"
+    },
+    "cylaw": {
+      "items": 0,
+      "cylaw_index_2026": {
+        "ok": false,
+        "reason": "http_error",
+        "url": "https://www.cylaw.org/nomoi/2026_arith_index.html"
+      },
+      "cylaw_walk_2026_I": {
+        "fetched": 0,
+        "listed": 0,
+        "highest": null,
+        "checked_down_to": null
+      },
+      "cylaw_walk_2026_II": {
+        "fetched": 0,
+        "listed": 0,
+        "highest": null,
+        "checked_down_to": null
+      },
+      "cylaw_walk_2026_III": {
+        "fetched": 0,
+        "listed": 0,
+        "highest": null,
+        "checked_down_to": null
+      },
+      "reason": "http_error"
+    },
+    "cylawkdp": {
+      "items": 0,
+      "kdp_index_2026": {
+        "ok": false,
+        "reason": "http_error",
+        "url": "https://www.cylaw.org/KDP/2026.html"
+      },
+      "reason": "http_error"
+    },
+    "nomoplatform": {
+      "items": 0,
+      "api_failures": [
+        {
+          "url": "https://www.nomoplatform.cy/wp-json/wp/v2/bill-status?_fields=id%2Cname%2Cslug&per_page=100&page=1",
+          "reason": "cloudflare",
+          "status": 403
+        },
+        {
+          "url": "https://www.nomoplatform.cy/wp-json/wp/v2/thematic-unit?_fields=id%2Cname%2Cslug&per_page=100&page=1",
+          "reason": "cloudflare",
+          "status": 403
+        },
+        {
+          "url": "https://www.nomoplatform.cy/wp-json/wp/v2/type-of-legislation?_fields=id%2Cname%2Cslug&per_page=100&page=1",
+          "reason": "cloudflare",
+          "status": 403
+        },
+        {
+          "url": "https://www.nomoplatform.cy/wp-json/wp/v2/competent-ministry?_fields=id%2Cname%2Cslug&per_page=100&page=1",
+          "reason": "cloudflare",
+          "status": 403
+        }
+      ],
+      "terms": {
+        "bill-status": 0,
+        "thematic-unit": 0,
+        "type-of-legislation": 0,
+        "competent-ministry": 0
+      },
+      "blocked": true,
+      "reason": "cloudflare"
+    },
+    "govcy": {
+      "items": 39,
+      "ok": true,
+      "posts": 39
+    },
+    "registrar": {
+      "items": 0,
+      "ok": true,
+      "listed": 9
+    },
+    "cbc": {
+      "items": 3,
+      "ok": true,
+      "listed": 796
+    }
+  },
+  "http": {
+    "requests": 24,
+    "cached": 0,
+    "failed": 10
+  },
+  "counts": {
+    "collected": 42,
+    "kept": 7,
+    "dropped": 35,
+    "other_laws": 0
+  }
+}
