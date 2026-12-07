@@ -1,90 +1,75 @@
 {
   "window": {
-    "start": "2026-11-23",
-    "end": "2026-11-29"
+    "start": "2026-11-30",
+    "end": "2026-12-06"
   },
-  "generated": "2026-11-30T14:11:00",
-  "host": "runnervm3lb7s",
+  "generated": "2026-12-07T05:23:59",
+  "host": "ip-10-0-132-54",
   "sources": {
     "gazette": {
       "items": 0,
       "gazette_app16": {
-        "ok": true,
-        "listed": 9,
-        "in_window": 1,
-        "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16",
-        "warning": null,
-        "label": "Παρ. Ι(Ι)",
-        "issues": [
-          {
-            "number": "5104",
-            "date": "2026-11-25"
-          }
-        ],
-        "latest_listed": "2026-11-25"
+        "ok": false,
+        "reason": "connection",
+        "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16"
       },
-      "gazette_pdf_failures": [
-        {
-          "issue": "5104",
-          "reason": "connection"
-        },
-        {
-          "issue": "4559",
-          "reason": "connection"
-        },
-        {
-          "issue": "4322",
-          "reason": "connection"
-        },
-        {
-          "issue": "6062",
-          "reason": "connection"
-        }
-      ],
       "gazette_app2": {
         "ok": true,
-        "listed": 4,
+        "listed": 5,
         "in_window": 1,
         "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=2",
         "warning": null,
         "label": "Παρ. Ι(ΙΙ)",
         "issues": [
           {
-            "number": "4559",
-            "date": "2026-11-25"
+            "number": "4560",
+            "date": "2026-12-01"
           }
         ],
-        "latest_listed": "2026-11-25"
+        "latest_listed": "2026-12-01"
       },
+      "gazette_pdf_failures": [
+        {
+          "issue": "4560",
+          "reason": "connection"
+        },
+        {
+          "issue": "6064",
+          "reason": "connection"
+        },
+        {
+          "issue": "6063",
+          "reason": "timeout"
+        }
+      ],
       "gazette_app3": {
         "ok": true,
         "listed": 3,
-        "in_window": 1,
+        "in_window": 0,
         "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=3",
         "warning": null,
         "label": "Παρ. Ι(ΙΙΙ)",
-        "issues": [
-          {
-            "number": "4322",
-            "date": "2026-11-25"
-          }
-        ],
+        "issues": [],
         "latest_listed": "2026-11-25"
       },
       "gazette_app6": {
         "ok": true,
-        "listed": 20,
-        "in_window": 1,
+        "listed": 21,
+        "in_window": 2,
         "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=6",
         "warning": null,
         "label": "Παρ. ΙΙΙ(Ι)",
         "issues": [
           {
-            "number": "6062",
-            "date": "2026-11-27"
+            "number": "6064",
+            "date": "2026-12-04"
+          },
+          {
+            "number": "6063",
+            "date": "2026-12-01"
           }
         ],
-        "latest_listed": "2026-11-27"
+        "latest_listed": "2026-12-04"
       },
       "reason": "connection"
     },
@@ -158,30 +143,30 @@
       "reason": "cloudflare"
     },
     "govcy": {
-      "items": 39,
+      "items": 32,
       "ok": true,
-      "posts": 39
+      "posts": 32
     },
     "registrar": {
-      "items": 0,
+      "items": 1,
       "ok": true,
       "listed": 9
     },
     "cbc": {
-      "items": 3,
+      "items": 2,
       "ok": true,
-      "listed": 796
+      "listed": 797
     }
   },
   "http": {
-    "requests": 24,
+    "requests": 22,
     "cached": 0,
     "failed": 10
   },
   "counts": {
-    "collected": 42,
-    "kept": 7,
-    "dropped": 35,
+    "collected": 35,
+    "kept": 9,
+    "dropped": 26,
     "other_laws": 0
   }
 }

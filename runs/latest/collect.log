@@ -1,44 +1,57 @@
 DEBUG urllib3.util.retry: Converted retries value: 2 -> Retry(total=2, connect=None, read=None, redirect=None, status=None)
 DEBUG urllib3.connectionpool: Starting new HTTPS connection (1): www.mof.gov.cy:443
+DEBUG urllib3.util.retry: Incremented Retry for (url='/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16'): Retry(total=1, connect=None, read=None, redirect=None, status=None)
+WARNING urllib3.connectionpool: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.mof.gov.cy', port=443): Read timed out. (read timeout=40.0)")': /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16
+DEBUG urllib3.connectionpool: Starting new HTTPS connection (2): www.mof.gov.cy:443
+DEBUG urllib3.util.retry: Incremented Retry for (url='/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16'): Retry(total=0, connect=None, read=None, redirect=None, status=None)
+WARNING urllib3.connectionpool: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectTimeoutError(<HTTPSConnection(host='www.mof.gov.cy', port=443) at 0x7e3f0eddf0e0>, 'Connection to www.mof.gov.cy timed out. (connect timeout=40.0)')': /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16
+DEBUG urllib3.connectionpool: Starting new HTTPS connection (3): www.mof.gov.cy:443
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.mof.gov.cy'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=16 HTTP/1.1" 200 5000
+DEBUG urllib3.connectionpool: Starting new HTTPS connection (4): www.mof.gov.cy:443
+DEBUG urllib3.util.retry: Incremented Retry for (url='/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=2'): Retry(total=1, connect=None, read=None, redirect=None, status=None)
+WARNING urllib3.connectionpool: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(104, 'Connection reset by peer')': /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=2
+DEBUG urllib3.connectionpool: Starting new HTTPS connection (5): www.mof.gov.cy:443
+DEBUG urllib3.util.retry: Incremented Retry for (url='/mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=2'): Retry(total=0, connect=None, read=None, redirect=None, status=None)
+WARNING urllib3.connectionpool: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(104, 'Connection reset by peer')': /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=2
+DEBUG urllib3.connectionpool: Starting new HTTPS connection (6): www.mof.gov.cy:443
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.mof.gov.cy'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/073E38DCEB94F101C2258EBA003841EB?OpenDocument HTTP/1.1" 200 4254
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=2 HTTP/1.1" 200 4848
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.mof.gov.cy'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/073E38DCEB94F101C2258EBA003841EB/$file/5104%2025%2011%202026%20PARARTIMA%201o%20MEROS%20I.pdf HTTP/1.1" 200 310959
-DEBUG urllib3.connectionpool: Resetting dropped connection: www.mof.gov.cy
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/2B2F1BFDDAEB81E4C2258EC000332D4C?OpenDocument HTTP/1.1" 200 4309
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.mof.gov.cy'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=2 HTTP/1.1" 200 4793
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.mof.gov.cy'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
-  warnings.warn(
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/E55018003B0DCBB6C2258EBA00310C7A?OpenDocument HTTP/1.1" 200 4302
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.mof.gov.cy'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
-  warnings.warn(
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/E55018003B0DCBB6C2258EBA00310C7A/$file/4559%2025%2011%202026%20PARART%CE%99MA%201o%20MEROS%20II.pdf HTTP/1.1" 200 983383
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/2B2F1BFDDAEB81E4C2258EC000332D4C/$file/4560%201%2012%202026%20PARART%CE%99MA%201o%20MEROS%20II.pdf HTTP/1.1" 200 927897
 DEBUG urllib3.connectionpool: Resetting dropped connection: www.mof.gov.cy
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.mof.gov.cy'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
 DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=3 HTTP/1.1" 200 4711
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.mof.gov.cy'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/BA24C9DBFE94DE49C2258EBA0030DA22?OpenDocument HTTP/1.1" 200 4288
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=6 HTTP/1.1" 200 5554
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.mof.gov.cy'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/BA24C9DBFE94DE49C2258EBA0030DA22/$file/4322%2025%2011%202026%20PARARTIMA%201o%20MEROS%20III.pdf HTTP/1.1" 200 6480745
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/B33529FD8833FC83C2258EC30038D93D?OpenDocument HTTP/1.1" 200 4263
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.mof.gov.cy'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+  warnings.warn(
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/B33529FD8833FC83C2258EC30038D93D/$file/6064%204%2012%202026%20PARARTIMA%203o%20MEROS%20I.pdf HTTP/1.1" 200 416238
 DEBUG urllib3.connectionpool: Resetting dropped connection: www.mof.gov.cy
+DEBUG urllib3.util.retry: Incremented Retry for (url='/mof/gpo/gazette.nsf/All/6CFF6216D7916AE9C2258EC0001FC1AE?OpenDocument'): Retry(total=1, connect=None, read=None, redirect=None, status=None)
+WARNING urllib3.connectionpool: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ReadTimeoutError("HTTPSConnectionPool(host='www.mof.gov.cy', port=443): Read timed out. (read timeout=40.0)")': /mof/gpo/gazette.nsf/All/6CFF6216D7916AE9C2258EC0001FC1AE?OpenDocument
+DEBUG urllib3.connectionpool: Starting new HTTPS connection (7): www.mof.gov.cy:443
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.mof.gov.cy'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/dmlgaz_appsw_gr/dmlgaz_appsw_gr?OpenDocument&OpenView&Count=1000&cp=12&app=6 HTTP/1.1" 200 5502
+DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/6CFF6216D7916AE9C2258EC0001FC1AE?OpenDocument HTTP/1.1" 200 4263
 /opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.mof.gov.cy'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/All/D8EFC3BC58A27C77C2258EBC00239995?OpenDocument HTTP/1.1" 200 4264
-/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host 'www.mof.gov.cy'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
-  warnings.warn(
-DEBUG urllib3.connectionpool: https://www.mof.gov.cy:443 "GET /mof/gpo/gazette.nsf/D8EFC3BC58A27C77C2258EBC00239995/$file/6062%2027%2011%202026%20PARARTIMA%203o%20MEROS%20I.pdf HTTP/1.1" 200 811285
+DEBUG urllib3.util.retry: Incremented Retry for (url='/mof/gpo/gazette.nsf/6CFF6216D7916AE9C2258EC0001FC1AE/$file/6063%201%2012%202026%20PARARTIMA%203o%20MEROS%20I.pdf'): Retry(total=1, connect=None, read=None, redirect=None, status=None)
+WARNING urllib3.connectionpool: Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'RemoteDisconnected('Remote end closed connection without response')': /mof/gpo/gazette.nsf/6CFF6216D7916AE9C2258EC0001FC1AE/$file/6063%201%2012%202026%20PARARTIMA%203o%20MEROS%20I.pdf
+DEBUG urllib3.connectionpool: Starting new HTTPS connection (8): www.mof.gov.cy:443
+DEBUG urllib3.util.retry: Incremented Retry for (url='/mof/gpo/gazette.nsf/6CFF6216D7916AE9C2258EC0001FC1AE/$file/6063%201%2012%202026%20PARARTIMA%203o%20MEROS%20I.pdf'): Retry(total=0, connect=None, read=None, redirect=None, status=None)
+WARNING urllib3.connectionpool: Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectionResetError(104, 'Connection reset by peer')': /mof/gpo/gazette.nsf/6CFF6216D7916AE9C2258EC0001FC1AE/$file/6063%201%2012%202026%20PARARTIMA%203o%20MEROS%20I.pdf
+DEBUG urllib3.connectionpool: Starting new HTTPS connection (9): www.mof.gov.cy:443
 INFO root: gazette: 0 items (BLOCKED: connection)
 DEBUG urllib3.connectionpool: Starting new HTTPS connection (1): www.cylaw.org:443
 DEBUG urllib3.connectionpool: https://www.cylaw.org:443 "GET /nomoi/2026_arith_index.html HTTP/1.1" 403 None
@@ -61,23 +74,23 @@ DEBUG urllib3.connectionpool: https://www.nomoplatform.cy:443 "GET /wp-json/wp/v
 WARNING cylaw_digest.http: fetch failed https://www.nomoplatform.cy/wp-json/wp/v2/competent-ministry?_fields=id%2Cname%2Cslug&per_page=100&page=1 -> 403 cloudflare
 INFO root: nomoplatform: 0 items (BLOCKED: cloudflare)
 DEBUG urllib3.connectionpool: Starting new HTTPS connection (1): www.gov.cy:443
-DEBUG urllib3.connectionpool: https://www.gov.cy:443 "GET /wp-json/wp/v2/posts?after=2026-11-23T00%3A00%3A00&before=2026-11-29T23%3A59%3A59&categories=182%2C183%2C254%2C218%2C188%2C217&per_page=100&page=1&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Clink%2Ctitle%2Cexcerpt%2Ccontent%2Ccategories HTTP/1.1" 200 None
-INFO root: govcy: 39 items
+DEBUG urllib3.connectionpool: https://www.gov.cy:443 "GET /wp-json/wp/v2/posts?after=2026-11-30T00%3A00%3A00&before=2026-12-06T23%3A59%3A59&categories=182%2C183%2C254%2C218%2C188%2C217&per_page=100&page=1&orderby=date&order=desc&_fields=id%2Cdate%2Cmodified%2Clink%2Ctitle%2Cexcerpt%2Ccontent%2Ccategories HTTP/1.1" 200 None
+INFO root: govcy: 32 items
 DEBUG urllib3.connectionpool: Starting new HTTPS connection (1): www.companies.gov.cy:443
 DEBUG urllib3.connectionpool: https://www.companies.gov.cy:443 "GET /gr/%CE%B2%CE%AC%CF%83%CE%B7-%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CF%8E%CE%BD/%CE%BD%CE%AD%CE%B1 HTTP/1.1" 200 None
-INFO root: registrar: 0 items
+DEBUG urllib3.connectionpool: https://www.companies.gov.cy:443 "GET /gr/%CE%B2%CE%AC%CF%83%CE%B7-%CF%80%CE%BB%CE%B7%CF%81%CE%BF%CF%86%CE%BF%CF%81%CE%B9%CF%8E%CE%BD/%CE%BD%CE%AD%CE%B1/1-%CE%B1%CE%BD%CE%B1%CE%BA%CE%BF%CE%B9%CE%BD%CF%89%CF%83%CE%B7 HTTP/1.1" 200 None
+INFO root: registrar: 1 items
 DEBUG urllib3.connectionpool: Starting new HTTPS connection (1): www.centralbank.cy:443
 DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements HTTP/1.1" 200 None
-DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements/mfis-26-11-20226 HTTP/1.1" 200 None
-DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements/npls-31-august-2026-25-11-2026 HTTP/1.1" 200 None
-DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements/governor-insights-23-11-2026 HTTP/1.1" 200 None
-INFO root: cbc: 3 items
-window 2026-11-23..2026-11-29: collected 42, kept 7, other laws 0, dropped 35
+DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements/statistics-on-interest-rates-applied-by-banking-institutions-03-12-2026 HTTP/1.1" 200 None
+DEBUG urllib3.connectionpool: https://www.centralbank.cy:443 "GET /en/announcements/ship-management-survey-for-the-first-half-of-2026-30-11-2026 HTTP/1.1" 200 None
+INFO root: cbc: 2 items
+window 2026-11-30..2026-12-06: collected 35, kept 9, other laws 0, dropped 26
   gazette       BLOCKED connection                       items=0
   cylaw         BLOCKED http_error                       items=0
   cylawkdp      BLOCKED http_error                       items=0
   nomoplatform  BLOCKED cloudflare                       items=0
-  govcy         ok                                       items=39
-  registrar     ok                                       items=0
-  cbc           ok                                       items=3
-→ runs/2026-11-23_2026-11-29/skeleton.md
+  govcy         ok                                       items=32
+  registrar     ok                                       items=1
+  cbc           ok                                       items=2
+→ runs/2026-11-30_2026-12-06/skeleton.md
